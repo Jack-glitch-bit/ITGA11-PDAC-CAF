@@ -1,0 +1,13 @@
+parameter	value
+seed	20260729
+cap_per_celltype	500
+min_cells	20
+primary_estimator	triMean
+population_size	FALSE
+distance_use	FALSE
+raw_use	TRUE
+nboot	100
+gse_primary_receiver	ECM-CAF (cCAF)
+gse_receiver_controls	iCAF (inflammatory);apCAF (antigen-presenting)
+cra_receiver	Matrix CAF
+candidate_rule	NicheNet HWM4/MP2 top25 union plus TGFB1/2/3; all CellChatDB receptor complexes containing ITGA11

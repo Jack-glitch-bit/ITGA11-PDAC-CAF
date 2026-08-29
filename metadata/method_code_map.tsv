@@ -1,0 +1,17 @@
+component	location	coverage
+Bulk differential expression and WGCNA	code/01_bulk_discovery	included
+Five-model ranking	code/02_machine_learning	included
+GSE212966 annotation	code/03_single_cell_annotation	included
+GeneNMF and enrichment	code/04_genenmf	included
+hdWGCNA and Shared34	code/05_hdwgcna	included
+CRA001160 projection and validation	code/06_independent_validation	included
+MiloR	code/07_milor	included
+decoupleR	code/08_regulatory_context	included
+NicheNet and LIANA	code/09_nichenet_liana	included; external prior required
+Virtual knockout	code/10_virtual_knockout	included; large inputs required
+CellChat	code/11_cellchat	included; large inputs required
+Spatial downstream analyses	code/12_spatial_downstream	included; primary spatial pipeline absent
+GSE16515 executable analysis	-	missing from source archive
+CPTAC/STRING executable analysis	-	missing from source archive
+RCTD and DestVI training	-	missing from source archive
+Primary composition adjustment and Moran's I	-	missing from source archive

@@ -1,0 +1,10 @@
+check	result	detail
+Selected scripts	PASS	70 scripts: 62 R, 5 Python, 3 PowerShell
+R structural syntax	PASS	Balanced strings and delimiters in 62 of 62 R scripts; full R runtime parse was unavailable in this session
+Python syntax	PASS	5 of 5 scripts parsed with Python ast
+PowerShell syntax	PASS	3 of 3 scripts parsed by the PowerShell AST parser
+Removed branches	PASS	No deleted historical, legacy, pilot, exploratory, or undocumented technical-model branch token detected in code
+Personal absolute paths	PASS	No user-specific Windows or Unix home/workspace path detected in selected scripts
+Large files	PASS	No file of 50 MB or larger included
+Code coverage	PARTIAL	Known missing primary scripts are documented in docs/CODE_LIMITATIONS.md
+Public repository URL	PENDING	Must be added only after the GitHub repository is public

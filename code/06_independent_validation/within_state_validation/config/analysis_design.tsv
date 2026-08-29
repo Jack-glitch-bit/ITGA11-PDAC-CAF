@@ -1,0 +1,14 @@
+item	value
+input_object	../objects/CRA001160_frozen_MP_projection_matrices.qs
+analysis_compartment	fibroblast_core
+primary_score	UCell
+weighted_confirmation	NMF_absolute
+compositional_sensitivity	NMF_fraction
+primary_cell_threshold	at least 20 cells in a patient-state stratum, with both ITGA11-detected and undetected cells
+strict_cell_threshold	at least 30 cells, at least 3 ITGA11-detected cells, and at least 3 undetected cells
+detected_only_threshold	at least 15 ITGA11-detected cells and at least 2 distinct nonzero ITGA11 expression values
+primary_programs	MP2 positive; MP3 negative
+primary_states	COL11A1-CTHRC1 matrix CAF; C7-APOD fibroblast; C3-IGF1 fibroblast
+biological_replicate	tumor sample/patient
+causal_scope	within-state association only; no causal claim
+not_in_scope	technical depth adjustment is the next separate step

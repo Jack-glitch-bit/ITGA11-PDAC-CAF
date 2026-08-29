@@ -1,0 +1,41 @@
+software_or_package	version	evidence
+Operating system	Windows 11 x64 build 26100	Original R sessionInfo records
+R	4.4.3 (2025-02-28 ucrt)	Original R sessionInfo records
+Seurat	5.1.0	Original package-version tables and sessionInfo
+SeuratObject	5.0.2	Original package-version tables and sessionInfo
+Matrix	1.7.2	Original package-version tables and sessionInfo
+data.table	1.16.0	Original package-version tables and sessionInfo
+harmony	1.2.1	Original environment configuration and installed analysis library
+GeneNMF	0.9.2	Original package-version table
+RcppML	0.3.7	Original package-version table
+UCell	2.8.0	Original package-version table
+qs	0.26.3	Original package-version tables
+clue	0.3.65	Original package-version table
+ggplot2	3.5.1	Original package-version tables and sessionInfo
+patchwork	1.2.0	Original package-version table
+miloR	2.0.0	Original package-version table and Supplementary Methods
+hdWGCNA	0.3.3	Installed analysis library used with archived scripts
+clusterProfiler	4.10.1	Original package-version table
+ReactomePA	1.48.0	Original package-version table
+fgsea	1.28.0	Original package-version table
+msigdbr	7.5.1	Original package-version table
+org.Hs.eg.db	3.18.0	Original package-version table
+AnnotationDbi	1.70.0	Original package-version table
+decoupleR	2.10.0	Original package-version table
+liana	0.1.14	Installed analysis library used with archived scripts
+nichenetr	2.2.1.1	Installed analysis library used with archived scripts
+scTenifoldKnk	1.0.2	Original runtime-version table
+scTenifoldNet	1.3	Original runtime-version table
+CellChat	2.1.2	Original CellChat sessionInfo
+mistyR	1.12.0	Installed analysis library used with archived scripts
+WGCNA	1.72.5	Installed analysis library used with archived scripts
+caret	6.0.94	Installed analysis library used with archived scripts
+pROC	1.18.5	Installed analysis library used with archived scripts
+limma	3.58.1	Original sessionInfo / installed analysis library
+edgeR	4.0.16	Original sessionInfo
+Python	3.12	Original spatial package notes
+h5py	not recorded	Required by archived Python scripts; no version evidence
+NumPy	not recorded	Required by archived Python scripts; no version evidence
+pandas	not recorded	Required by archived Python scripts; no version evidence
+SciPy	not recorded	Required by archived Python scripts; no version evidence
+scikit-learn	not recorded	Required by archived Python scripts; no version evidence

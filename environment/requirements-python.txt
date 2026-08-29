@@ -1,0 +1,6 @@
+# Python 3.12 was recorded; exact package versions were not preserved.
+h5py
+numpy
+pandas
+scikit-learn
+scipy

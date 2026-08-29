@@ -1,0 +1,27 @@
+parameter	value
+analysis_design	all cells; cohorts independently networked and knocked out
+patient_balancing	none
+positive_cell_filter	none
+sensitivity_analysis	none
+GSE212966_cells	3616
+CRA001160_cells	2100
+target_genes	ITGA11;TGFBR1;TGFBR2;SMAD2;SMAD3
+shared_present_genes	17337
+shared_detectable_genes	9425
+network_gene_cap	5000
+detection_fraction_min	0.05
+nc_lambda	0
+nc_nNet	10
+nc_nCells	500
+nc_nComp	3
+nc_scaleScores	TRUE
+nc_symmetric	FALSE
+nc_q	0.9
+td_K	3
+td_maxIter	1000
+td_maxError	0.00001
+td_nDecimal	3
+ma_nDim	2
+parallel_cohorts	TRUE
+cores_per_cohort	7
+network_workers_per_cohort	5

@@ -1,0 +1,10 @@
+item	value
+question	Does the within-state MP2-ITGA11 detection association persist after adjusting technical sequencing depth?
+biological_replicate	tumor sample/patient
+analysis_stratum	tumor sample by locally curated fibroblast state
+primary_eligibility	at least 20 cells, at least 3 ITGA11 detected and 3 undetected
+strict_eligibility	at least 30 cells, at least 5 ITGA11 detected and 5 undetected
+primary_score	MP2 UCell
+primary_model	ITGA11 detection ~ standardized MP2 UCell + standardized log1p(nCount_RNA)
+primary_states	COL11A1-CTHRC1 matrix CAF; C7-APOD fibroblast; C3-IGF1 fibroblast
+causal_scope	technical-adjusted association only; no causal inference
