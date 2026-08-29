@@ -7,4 +7,4 @@ Removed branches	PASS	No deleted historical, legacy, pilot, exploratory, or undo
 Personal absolute paths	PASS	No user-specific Windows or Unix home/workspace path detected in selected scripts
 Large files	PASS	No file of 50 MB or larger included
 Code coverage	PARTIAL	Known missing primary scripts are documented in docs/CODE_LIMITATIONS.md
-Public repository URL	PENDING	Must be added only after the GitHub repository is public
+Public repository URL	PASS	Repository URL fixed as https://github.com/Jack-glitch-bit/ITGA11-PDAC-CAF
